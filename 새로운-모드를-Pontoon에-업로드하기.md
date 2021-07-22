@@ -6,14 +6,14 @@
 1. Git 레포를 하나 만든다
 2. 레포를 Clone 받는다
 3. 레포 폴더에 **en** 폴더를 만든 후 번역할 원본 모드를 넣는다
-    * 만약 이미 번역이 된 모드라면 (위키 아직 안적음)를 참고
+    * 만약 이미 번역이 된 모드라면 [여기](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%EA%B8%B0%EC%A1%B4-%EB%B2%88%EC%97%AD%EB%B3%B8%EC%9D%B4-%EC%A1%B4%EC%9E%AC%ED%95%98%EB%8A%94-%EB%AA%A8%EB%93%9C%EB%A5%BC-Pontoon%EC%97%90-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0)를 참고
 4. push
 
 ## 기존 Git 레포에 추가하는 경우
 1. Git 레포를 Clone 받는다
 2. 레포 폴더에 **모드 이름**으로 폴더를 만든다
 3. 만들어진 폴더에 **en** 폴더를 만든 후 번역할 원본 모드를 넣는다
-    * 만약 이미 번역이 된 모드라면 (위키 아직 안적음)를 참고
+    * 만약 이미 번역이 된 모드라면 [여기](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%EA%B8%B0%EC%A1%B4-%EB%B2%88%EC%97%AD%EB%B3%B8%EC%9D%B4-%EC%A1%B4%EC%9E%AC%ED%95%98%EB%8A%94-%EB%AA%A8%EB%93%9C%EB%A5%BC-Pontoon%EC%97%90-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0)를 참고
 4. push
 
 ## 작성중
