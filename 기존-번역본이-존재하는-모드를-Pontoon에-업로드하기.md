@@ -7,14 +7,14 @@
 1. git 레포를 하나 만든다
 2. 레포를 Clone 받는다
 3. 레포 폴더에 **ko**, **en** 폴더를 만든다
-4. 통합기(Mod-Merge)를 이용해서 **ko** 폴더와 **en** 폴더를 채운다
+4. 통합기(Mod-Merge)를 이용해서 **ko** 폴더와 **en** 폴더를 채운다 [참고](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%ED%86%B5%ED%95%A9%EA%B8%B0-(Mod-Merge)-%EC%84%A4%EB%AA%85)
 5. push
 
 ## 기존 Git 레포에 추가하는 경우
 1. git 레포를 Clone 받는다
 2. 레포 폴더에 **모드 이름**으로 폴더를 만든다
 3. 만들어진 폴더에 **ko**, **en** 폴더를 만든다
-4. 통합기(Mod-Merge)를 이용해서 **ko** 폴더와 **en** 폴더를 채운다
+4. 통합기(Mod-Merge)를 이용해서 **ko** 폴더와 **en** 폴더를 채운다 [참고](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%ED%86%B5%ED%95%A9%EA%B8%B0-(Mod-Merge)-%EC%84%A4%EB%AA%85)
 5. push
 
 ## 작성중
