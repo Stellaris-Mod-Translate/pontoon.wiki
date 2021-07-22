@@ -2,10 +2,10 @@
 
 ## 모드를 새로 Pontoon에 업로드
 
-[새로운 모드를 Pontoon에 업로드 하기](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-%EB%AA%A8%EB%93%9C%EB%A5%BC-Pontoon%EC%97%90-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0)
+[새로운 모드를 Pontoon에 업로드](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-%EB%AA%A8%EB%93%9C%EB%A5%BC-Pontoon%EC%97%90-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0)
 
 
-[기존 번역본이 존재하는 모드를 Pontoon에 업로드하기](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%EA%B8%B0%EC%A1%B4-%EB%B2%88%EC%97%AD%EB%B3%B8%EC%9D%B4-%EC%A1%B4%EC%9E%AC%ED%95%98%EB%8A%94-%EB%AA%A8%EB%93%9C%EB%A5%BC-Pontoon%EC%97%90-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0)
+[기존 번역본이 존재하는 모드를 Pontoon에 업로드](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%EA%B8%B0%EC%A1%B4-%EB%B2%88%EC%97%AD%EB%B3%B8%EC%9D%B4-%EC%A1%B4%EC%9E%AC%ED%95%98%EB%8A%94-%EB%AA%A8%EB%93%9C%EB%A5%BC-Pontoon%EC%97%90-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0)
 
 ## 이미 Pontoon 프로젝트가 존재하는 모드를 업데이트
 
