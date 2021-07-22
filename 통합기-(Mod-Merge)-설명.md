@@ -12,6 +12,9 @@
 
 ## 통합기 사용 방법
 
+- 파이썬 깔려있어야됨
+- Git 깔려있어야됨
+
 1. [통합기 레포](https://github.com/Stellaris-Mod-Translate/Mod-Merge)를 Clone 받기
 2. Clone받은 통합기 폴더에 **ko**, **en**폴더를 만든다
 3. **ko**폴더에는 번역본 파일을 넣는다
