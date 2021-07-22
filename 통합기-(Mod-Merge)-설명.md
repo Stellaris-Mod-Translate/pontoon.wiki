@@ -22,6 +22,7 @@
 7. 모드를 업로드할 때 이 **merged**폴더의 결과물을 사용하게 됩니다
     - **en** 폴더(통합기 폴더 아님, 깃 모드 폴더임)에는 원문 파일을 넣고
     - **ko** 폴더(통합기 폴더 아님, 깃 모드 폴더임)에는 **merged**의 내용물을 넣으면 됩니다.
+    - [여기](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%EA%B8%B0%EC%A1%B4-%EB%B2%88%EC%97%AD%EB%B3%B8%EC%9D%B4-%EC%A1%B4%EC%9E%AC%ED%95%98%EB%8A%94-%EB%AA%A8%EB%93%9C%EB%A5%BC-Pontoon%EC%97%90-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0)의 4. 항목에서 필요한 파일이 이것입니다
 
 ## 정리
 
