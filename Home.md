@@ -11,6 +11,10 @@
 
 - 주의!!!!!!!!!!!!!!!!! 아직 미구현 **디스코드**에 문의하세요
 
+---
+[폰툰 프로젝트 작성법](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%ED%8F%B0%ED%88%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9E%91%EC%84%B1%EB%B2%95)
+
+
 ## 기타
 
 [폰툰 프로젝트와 Git 레포와의 관계](https://github.com/Stellaris-Mod-Translate/pontoon/wiki/%ED%8F%B0%ED%88%B0%EA%B3%BC-Git-%EB%A0%88%ED%8F%AC%EC%99%80%EC%9D%98-%EA%B4%80%EA%B3%84)
